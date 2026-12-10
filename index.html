@@ -4,16 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Samuel Niyonsaba | Mechatronics Technician</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#0f1e2e;color:#fff;line-height:1.6}
 a{color:#e8a020;text-decoration:none}
 .container{max-width:1000px;margin:auto;padding:20px}
-header{padding:70px 0 40px;text-align:center}
-header h1{font-size:42px;letter-spacing:1px}
+header{padding:50px 0 30px;text-align:center}
+header h1{font-size:42px}
 header h2{color:#e8a020;font-size:22px;margin:10px 0}
 header p{color:#cbd5e1}
+.profile-img{width:220px;height:220px;object-fit:cover;border-radius:50%;border:5px solid #e8a020;margin-bottom:20px}
+.gallery-img{width:100%;height:280px;object-fit:cover;border-radius:15px;margin-bottom:10px}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.gallery-grid img{width:100%;height:200px;object-fit:cover;border-radius:12px}
 .btn{display:inline-block;margin:15px 8px;padding:12px 24px;border-radius:30px;font-weight:700}
 .btn-yellow{background:#e8a020;color:#000}
 .btn-outline{border:2px solid #fff;color:#fff}
@@ -22,17 +25,16 @@ h3{color:#e8a020;font-size:24px;margin-bottom:15px;text-transform:uppercase}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 .card{background:#0f1e2e;padding:20px;border-radius:15px;border:1px solid #2a4a65}
 .card b{color:#e8a020}
-ul{padding-left:20px}
-li{margin:8px 0}
+ul{padding-left:20px}li{margin:8px 0}
 .tag{display:inline-block;background:#e8a020;color:#000;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:700;margin:4px}
 footer{text-align:center;padding:30px;color:#cbd5e1}
-@media(max-width:650px){header h1{font-size:30px}.grid{grid-template-columns:1fr}}
+@media(max-width:650px){header h1{font-size:30px}.grid,.gallery-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="container">
-
 <header>
+  <img src="img1.jpg" alt="Samuel Niyonsaba" class="profile-img">
   <p style="letter-spacing:3px;color:#e8a020">HELLO, I'M</p>
   <h1>SAMUEL NIYONSABA</h1>
   <h2>Mechatronics Technician | Mechanical, Electrical,<br>Industrial Maintenance & Automation</h2>
@@ -44,89 +46,55 @@ footer{text-align:center;padding:30px;color:#cbd5e1}
 
 <section>
   <h3>About Me</h3>
-  <p>Mechanical and mechatronics technician with practical technical experience and an Advanced Diploma in Mechatronics Technology. Currently working at Azam (Bakhresa Grain Milling Rwanda Ltd), supporting maintenance and troubleshooting of industrial machinery and production equipment.</p>
-  <p style="margin-top:10px">Hands-on exposure to mechanical and electrical systems, industrial electronics, hydraulics, pneumatics, automation, equipment inspection, and preventive and corrective maintenance. Able to diagnose equipment faults, coordinate technical tasks, prepare technical reports, and contribute to reliable production operations.</p>
-  <div style="margin-top:15px">
-    <span class="tag">Adaptable</span><span class="tag">Teamwork</span><span class="tag">Problem Solving</span><span class="tag">Safety First</span>
-  </div>
-</section>
-
-<section>
-  <h3>Core Technical Skills</h3>
-  <div class="grid">
-    <div class="card"><b>Maintenance</b><br>Preventive & Corrective Maintenance, Equipment Inspection, Fault Diagnosis</div>
-    <div class="card"><b>Automation</b><br>PLC Based Control Systems, Sensors & Actuators, Control Circuits</div>
-    <div class="card"><b>Mechanical Systems</b><br>Motors, Conveyors, Mechanical Drives, Hydraulics & Pneumatics</div>
-    <div class="card"><b>Tools & Reporting</b><br>Operational Testing, Technical Reporting, Microsoft Word / Excel / PowerPoint</div>
-  </div>
+  <img src="img2.jpg" alt="Samuel with family" class="gallery-img">
+  <p>Mechanical and mechatronics technician with Advanced Diploma in Mechatronics Technology. Currently working at Azam (Bakhresa Grain Milling Rwanda Ltd), supporting maintenance and troubleshooting of industrial machinery and production equipment.</p>
+  <p style="margin-top:10px">Hands-on in mechanical and electrical systems, industrial electronics, hydraulics, pneumatics, automation, equipment inspection, and preventive and corrective maintenance.</p>
 </section>
 
 <section id="work">
-  <h3>Experience</h3>
-  <div class="card" style="margin-bottom:15px">
-    <b>AZAM - BAKHRESA GRAIN MILLING RWANDA LTD</b><br>
-    Maintenance Technician | May 2025 - Present
-    <ul>
-      <li>Carry out routine maintenance and troubleshooting of industrial machinery and production equipment</li>
-      <li>Support preventive and corrective maintenance to maintain equipment availability</li>
-      <li>Assist with inspection, repair and troubleshooting of mechanical and electrical systems</li>
-      <li>Coordinate technical activities with maintenance colleagues and support production</li>
-    </ul>
-  </div>
-  <div class="card" style="margin-bottom:15px">
-    <b>AZAM - Intern</b> | June 2024 - Aug 2024 & Aug 2023 - Jan 2024
-    <ul><li>Supported maintenance team, team assignments, process-improvement, organizing technical files and reports</li></ul>
-  </div>
-  <div class="card">
-    <b>KIGALI TECHNICAL ZONE COMPANY</b> | Technical Experience
-    <ul><li>Practical technical activities, maintenance and repair, equipment inspection and troubleshooting</li></ul>
-  </div>
+  <h3>Experience - At Azam</h3>
+  <img src="img3.jpg" alt="Samuel at Azam" class="gallery-img">
+  <div class="card"><b>AZAM - BAKHRESA GRAIN MILLING RWANDA LTD</b><br>Maintenance Technician | May 2025 - Present<ul><li>Routine maintenance and troubleshooting of industrial machinery</li><li>Preventive and corrective maintenance to maintain equipment availability</li><li>Inspection, repair and troubleshooting of mechanical and electrical systems</li></ul></div>
+</section>
+
+<section>
+  <h3>Education</h3>
+  <img src="img4.jpg" alt="Samuel Graduation" class="gallery-img">
+  <ul><li><b>Advanced Diploma in Mechatronics Technology</b> - IPRC Tumba</li><li><b>High School - Electronics Services</b> - Lycée de Nyanza</li><li><b>O' Level</b> - GS Gihundwe, Rusizi</li><li><b>Government Scholarship 2022</b> - Higher Education Council, Rwanda</li></ul>
 </section>
 
 <section>
   <h3>Featured Projects</h3>
   <div class="grid">
-    <div class="card"><b>1. Dual-Axis Solar Tracking System</b><br>Arduino + LDR sensors + Servo motors. Increases solar panel efficiency by keeping panel facing the sun. <br><br><span class="tag">Arduino</span> <span class="tag">Automation</span></div>
-    <div class="card"><b>2. Industrial Machinery Troubleshooting</b><br>Fault diagnosis on motors, conveyors and pneumatic systems at Azam to reduce downtime. <br><br><span class="tag">Maintenance</span> <span class="tag">PLC</span></div>
-    <div class="card"><b>3. Climate Change Innovation</b><br>Interest in mechatronics design for sustainable, energy-efficient solutions. <br><br><span class="tag">Innovation</span></div>
-    <div class="card"><b>4. Preventive Maintenance System</b><br>Inspection schedules, documentation and reporting for reliable production operations. <br><br><span class="tag">Reliability</span></div>
+    <div class="card"><b>1. Dual-Axis Solar Tracking System</b><br>Arduino + LDR + Servo motors. Increases solar efficiency.<br><br><span class="tag">Arduino</span> <span class="tag">Automation</span></div>
+    <div class="card"><b>2. Industrial Machinery Troubleshooting</b><br>Fault diagnosis on motors, conveyors and pneumatic systems at Azam.<br><br><span class="tag">Maintenance</span> <span class="tag">PLC</span></div>
   </div>
 </section>
 
+<!-- ALL YOUR PHOTOS GALLERY -->
 <section>
-  <h3>Education & Certifications</h3>
-  <ul>
-    <li><b>Advanced Diploma in Mechatronics Technology</b> - Tumba College of Technology (IPRC Tumba)</li>
-    <li><b>High School Certificate - Electronics Services</b> - Lycée de Nyanza</li>
-    <li><b>O' Level</b> - GS Gihundwe, Rusizi</li>
-    <li><b>Government Scholarship 2022</b> - Higher Education Council, Republic of Rwanda</li>
-    <li>Certifications: Entrepreneurship for Tourism Business, Soft Skills, INA Leadership</li>
-  </ul>
-</section>
-
-<section>
-  <h3>Languages & Interests</h3>
-  <p><b>Languages:</b> Kinyarwanda (Native), English (Fluent), Kiswahili (Intermediate)</p>
-  <p style="margin-top:10px"><b>Interests:</b> Climate change innovations, Mechatronics design, Swimming, Football, Volleyball, Basketball</p>
+  <h3>My Photo Gallery - All 9 Images</h3>
+  <p style="margin-bottom:15px;color:#cbd5e1">Work, graduation, and life in Kigali.</p>
+  <div class="gallery-grid">
+    <img src="img1.jpg" alt="Photo 1">
+    <img src="img2.jpg" alt="Photo 2">
+    <img src="img3.jpg" alt="Photo 3">
+    <img src="img4.jpg" alt="Photo 4">
+    <img src="img5.jpg" alt="Photo 5">
+    <img src="img6.jpg" alt="Photo 6">
+    <img src="img7.jpg" alt="Photo 7">
+    <img src="img8.jpg" alt="Photo 8">
+    <img src="img9.jpg" alt="Photo 9">
+  </div>
 </section>
 
 <section id="contact">
   <h3>Let's Work Together</h3>
-  <p>Available for maintenance technician roles, industrial automation projects, and technical collaborations in Rwanda and beyond.</p>
-  <p style="margin-top:15px;font-size:18px">
-    📞 <a href="tel:+250787341127">+250 787 341 127</a><br>
-    📧 <a href="mailto:samuelniyonsaba46@gmail.com">samuelniyonsaba46@gmail.com</a><br>
-    📍 Kigali, Rwanda
-  </p>
+  <p>Available for maintenance technician roles, industrial automation projects, and technical collaborations.</p>
+  <p style="margin-top:15px;font-size:18px">📞 <a href="tel:+250787341127">+250 787 341 127</a><br>📧 <a href="mailto:samuelniyonsaba46@gmail.com">samuelniyonsaba46@gmail.com</a><br>📍 Kigali, Rwanda</p>
   <a class="btn btn-yellow" href="https://wa.me/250787341127" target="_blank">Message on WhatsApp</a>
-  <a class="btn btn-outline" href="mailto:samuelniyonsaba46@gmail.com">Send Email</a>
 </section>
-
-<footer>
-  <p>© 2026 Samuel Niyonsaba. Built for reliable machines and reliable production.</p>
-  <p>References available on request: Kayumba Theophile (Azam Supervisor), Kanamugire Ibrahim, Ndacyayisaba Raymond (IPRC Tumba)</p>
-</footer>
-
+<footer><p>© 2026 Samuel Niyonsaba. Built for reliable machines and reliable production.</p></footer>
 </div>
 </body>
 </html>
